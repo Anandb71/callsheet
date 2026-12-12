@@ -1,0 +1,46 @@
+@page { size: auto; margin: 13mm; }
+
+@media print {
+  :root { --color-ink: black; --color-muted: black; --color-rule: black; --color-accent: black; }
+  body { color: black; background: white; }
+  .page-width { width: 100%; }
+  .print-only { display: block; }
+  .toolbar, .banner, .toast, dialog, .editor, .run-of-show, .artwork,
+  .call-dot, .call-sheet svg { display: none !important; }
+  .call-sheet { padding: 0; }
+  .masthead { padding: 0 0 6mm; grid-template-columns: minmax(0, 1fr) auto; }
+  .stripes { print-color-adjust: exact; }
+  .masthead h1 { font-size: 30pt; margin: 2mm 0 3mm; }
+  .shoot-meta { font-size: 11pt; }
+  .general-call { padding: 3mm 0 3mm 6mm; }
+  .general-call time { font-size: 36pt; }
+  .location-strip {
+    padding: 0;
+    border: 1.5pt solid;
+    grid-template-columns: 40% auto;
+  }
+  .location-strip > div, .location-strip > div + div { padding: 3mm; }
+  .location-strip p, .location-strip > :first-child p { font-size: 10pt; }
+  .schedule { margin-top: 7mm; display: block; }
+  .tables { border: 0; padding: 0; }
+  .tables section + section { margin-top: 7mm; }
+  .section-title {
+    border: 1.5pt solid;
+    padding: 2.5mm 3mm;
+    font-size: 12pt;
+    text-transform: uppercase;
+    letter-spacing: .055em;
+    break-after: avoid;
+  }
+  table { border: 1.5pt solid; border-top-width: 0; }
+  th, td, td:last-child, th:last-child { border: .6pt solid; padding: 2.5mm 3mm; }
+  th { font-size: 8pt; border-top: 0; }
+  td, td time { font-size: 10pt; }
+  tr { break-inside: avoid; }
+  .notes, .tag { color: black; }
+  .tag { font-size: 9pt; padding: 0; background: none; }
+  /* Give longer schedules more room without clipping overflow. */
+  .tables:has(tbody tr:nth-child(7)) :is(th, td) { padding-block: 1mm; }
+  .tables:has(tbody tr:nth-child(7)) :is(td, time) { font-size: 9pt; }
+  .empty { border: 1pt solid; padding: 3mm; }
+}
