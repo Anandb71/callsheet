@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500 180" fill="#383832">
+  <title>The Last Ferry, Fort Kochi</title>
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="3" height="4">
+      <path d="M0 4 3 0M-1 2 1-1M2 5 4 2" stroke="#383832" stroke-width=".65"/>
+    </pattern>
+    <pattern id="rail" patternUnits="userSpaceOnUse" width="7" height="10">
+      <path d="M0 0V10" stroke="#383832" stroke-width="1.6"/>
+    </pattern>
+    <g id="frond">
+      <path d="M0 0Q17-22 43-1 24-15 0 0"/>
+      <path d="M1 0Q6-8 18-9L8-3l8-3-7 6 12-8-5 6 8-5-2 5 5-4 1 4 1-3 4 4-1-4 6 5-1-3 9 6Q17-22 1 0"/>
+    </g>
+    <g id="palm">
+      <path d="M-2 0Q8-43 0-85L1-86Q12-45 3 0"/>
+      <g transform="translate(0 -85)">
+        <use xlink:href="#frond" transform="rotate(25) scale(.8)"/>
+        <use xlink:href="#frond" transform="rotate(62) scale(.72)"/>
+        <use xlink:href="#frond" transform="rotate(-15)"/>
+        <use xlink:href="#frond" transform="rotate(-52) scale(.6)"/>
+        <use xlink:href="#frond" transform="scale(-1 1) rotate(12)"/>
+        <use xlink:href="#frond" transform="scale(-1 1) rotate(-30) scale(.88)"/>
+        <use xlink:href="#frond" transform="scale(-1 1) rotate(58) scale(.8)"/>
+        <circle r="3"/>
+      </g>
+    </g>
+    <path id="bird" d="M0 0Q6-2 12 3 15-3 25-4 16-1 13 6L11 6Q7 1 0 0Z"/>
+    <path id="coast" d="M0 118q17-4 22-2l6-3 12 1 3-4 7 1 3-5 6 2 16-4 7 3 5-4 4 1 8-2 7 6 3-1 9 3 4-3 5 3 16-2 7 2 4-2 12 4 13-5 5 2 10-5 9 1 14-3 12 6 12-2 5 4 11-3 4 3 8-4 7 2 11-6 5 1 7-3 4 3 10 1 5 3 12-3 13 5 11-4 3 2 5-3 14 4 9-3 13 1 16-3 10 3 10-3 12 3 13-2 24 9 20 1 5 4Z"/>
+    <g id="windows">
+      <path d="M0 0h12v15H0zm15 0h12v15H15zm15 0h12v15H30zm15 0h12v15H45z"/>
+      <path d="M1 4H56M1 13H56" stroke="#faf8f4" stroke-width=".55"/>
+    </g>
+    <g id="fender">
+      <ellipse rx="4.5" ry="5.5"/>
+      <ellipse rx="2.4" ry="3.2" fill="#faf8f4"/>
+      <path d="M0-5V-9" stroke="#383832"/>
+    </g>
+    <filter id="rough" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence baseFrequency=".45" numOctaves="3" seed="37" result="paper"/>
+      <feDisplacementMap in="SourceGraphic" in2="paper" scale="1.45" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#rough)">
+    <!-- Distant shore and palms -->
+    <use xlink:href="#coast" opacity=".32"/>
+    <use xlink:href="#coast" fill="url(#hatch)"/>
+    <path d="M9 119l30-3 4-3 11 1 14-5 4 2 7-3 11 5 21-2 10 5 17-1 9 4 178-3 18-3 11 1 12-4 19 4 19-4 16 3 11-3 34 6 27 3Z"/>
+    <g opacity=".65">
+      <use xlink:href="#palm" transform="translate(32 114) rotate(-9) scale(.29)"/>
+      <use xlink:href="#palm" transform="translate(98 114) rotate(18) scale(.39)"/>
+      <use xlink:href="#palm" transform="translate(118 114) rotate(-2) scale(.28)"/>
+      <use xlink:href="#palm" transform="translate(451 114) rotate(7) scale(.36)"/>
+      <use xlink:href="#palm" transform="translate(442 114) rotate(-8) scale(.24)"/>
+      <use xlink:href="#palm" transform="translate(476 115) rotate(-9) scale(.18)"/>
+    </g>
+    <use xlink:href="#palm" transform="translate(59 117) rotate(-18) scale(.55)"/>
+    <use xlink:href="#palm" transform="translate(65 116) rotate(9) scale(.85)"/>
+    <use xlink:href="#palm" transform="translate(84 115) rotate(19) scale(.57)"/>
+    <use xlink:href="#palm" transform="translate(54 113) rotate(-5) scale(.41)"/>
+    <use xlink:href="#bird" transform="translate(134 50) rotate(-8) scale(.58)"/>
+    <use xlink:href="#bird" transform="translate(156 32) rotate(12) scale(.86)"/>
+    <use xlink:href="#bird" transform="translate(188 45) scale(.47)"/>
+    <use xlink:href="#bird" transform="translate(317 21) rotate(12) scale(.55)"/>
+    <use xlink:href="#bird" transform="translate(342 30) scale(.37)"/>
+    <!-- Cantilever fishing net -->
+    <g fill="none" stroke="#383832" stroke-linecap="round">
+      <path stroke-width="2.7" d="M390 118 410 58 425 117M404 119 410 58M402 83 347 48M404 85 450 99M401 82 343 80M384 119V96H442V117M405 82V38"/>
+      <path stroke-width=".95" d="M343 80 405 43 450 99 445 114M348 49 405 42 439 113 405 82 390 117 418 98 408 119 416 119M406 40 401 93M383 97 366 81 368 119M345 80Q344 62 348 49 373 69 370 81L347 50M345 80Q370 117 398 83M404 84 428 66 448 100M406 43 426 66 403 81M427 97 426 115M434 97V114"/>
+      <path stroke-width=".6" d="M350 53Q349 72 346 80M353 53Q355 77 346 80M346 80 364 61 405 43M375 79 405 44M346 80 359 58 370 80M347 80Q366 100 389 83M411 56 420 90M402 60 399 90M426 92 440 110"/>
+    </g>
+    <path fill="url(#hatch)" d="M347 49 399 82Q366 113 343 80Z"/>
+    <path d="m373 97 9-10h15l8 10h-8v11h-15V97zm54-5h9v4h-9z"/>
+    <!-- Wooden passenger ferry -->
+    <g transform="rotate(-1.5 225 116)">
+      <path d="M134 123V89L180 74H306L321 88V124Z" fill="#faf8f4"/>
+      <g stroke="#383832" fill="none">
+        <path d="M132 115V86L179 74H310L318 86V119M148 113V84M158 113V83M306 117V84M177 116V80M285 114V80M201 116V81M269 119V78" stroke-width="2.6"/>
+        <path d="M124 118V103H321V115M133 104H320M136 94H316M182 79V65H246M141 112H319M145 75 265 72M189 72H263M126 112V74L138 112M178 73 230 45 299 73M227 74V40M229 73V33M220 46H237M307 73V55L328 109"/>
+        <path d="M169 78H313M130 86 167 78M129 89 169 81H315" stroke-width="2.2"/>
+      </g>
+      <path d="M229 34q6-5 15-1l7-1-4 8q-8 4-18 0Z"/>
+      <path d="M162 74V58h9v16zm-1-17v-3h11v3zM198 70V55h7v15zM214 72V60h6v12z"/>
+      <path d="M238 76 241 54H279L295 61V79Z" fill="#faf8f4" stroke="#383832" stroke-width="2"/>
+      <path d="M236 54v-3H280L299 60 297 62 278 55ZM244 58h8v10h-8zm11 0h8v10h-8zm11 0h9v10h-9zm13 0 13 5v8l-13-3z"/>
+      <path fill="url(#rail)" d="M161 65H239V75H161Z"/>
+      <path d="M126 84 165 72H310L325 84H132V88L122 87Z"/>
+      <path d="M129 84 168 75H308L318 80H165Z" fill="#faf8f4"/>
+      <path d="M160 76H316V81H160Z" fill="url(#hatch)"/>
+      <use xlink:href="#windows" x="178" y="86"/>
+      <use xlink:href="#windows" x="240" y="86"/>
+      <path d="M139 91 145 89V103H139ZM151 88H156V103H151ZM161 87H174V102H161ZM300 87H306V102H300ZM311 87H316V102H311Z"/>
+      <path fill="url(#rail)" d="M124 104H324V114H124Z"/>
+      <path d="M108 110Q206 119 318 108L352 103L329 128Q242 134 122 126Z"/>
+      <path d="M112 113Q212 122 343 107L334 117Q243 130 118 119Z" fill="#faf8f4"/>
+      <path d="M117 117Q210 126 337 113" fill="none" stroke="#383832"/>
+      <use xlink:href="#fender" x="140" y="116"/>
+      <use xlink:href="#fender" x="175" y="117"/>
+      <use xlink:href="#fender" x="224" y="117"/>
+      <use xlink:href="#fender" x="273" y="115"/>
+      <use xlink:href="#fender" x="310" y="113"/>
+      <path stroke="#faf8f4" stroke-width=".8" d="M154 124H292M134 126H233M267 126H327M155 128H175"/>
+    </g>
+    <!-- Wake and broken reflections -->
+    <path d="M3 125l78-4 45 3-55 1 22 2-68 3 18-4zm474-1-80-3-61 1 50 3-29 1 57 1-4-2zm-367 7 60-3 78 3 109-5-4 4 40 1-99 2 41 2-78 2 40 2-99 1 7-3-55 1 20-4-60-1z"/>
+    <path fill="none" stroke="#383832" stroke-linecap="round" stroke-width="1.45" d="M20 135H68M49 138H89M64 133H100M84 140H137M111 136H145M131 144H194M168 148H232M171 142H271M195 152H240M220 154H252M246 147H300M277 141H326M302 146H337M329 136H374M349 141H414M359 134H443M388 131H469M440 127H492M54 147H82M65 151H98M97 146H119M330 151H369M376 145H399M390 139H455M226 159H270"/>
+    <path stroke="#faf8f4" d="M138 132H280M188 135H321M202 138H274M57 124H95M393 124H428"/>
+  </g>
+</svg>
