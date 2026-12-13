@@ -1,3 +1,5 @@
+export const clock = /\b(?:\d{1,2}[:.]?\d{2}(?:\s*[ap]\.?m\.?)?|\d{1,2}\s*[ap]\.?m\.?)(?!\w)/i
+
 /** Convert handwritten and 24 hour times into the value used by a time input. */
 export function normalizeTime(value: string): string | null {
   const match = /^(\d{1,2})(?:[:.]?(\d{2}))?\s*([ap]\.?m\.?)?$/i.exec(value.trim())

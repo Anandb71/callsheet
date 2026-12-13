@@ -1,6 +1,6 @@
 import type { Sheet } from '../types'
 import { blankSheet } from './sample'
-import { normalizeTime } from './time'
+import { clock, normalizeTime } from './time'
 
 export const messyExample = `Production: Low Tide
 Day 2 of 3 • Sat 13 Mar 2027
@@ -26,7 +26,7 @@ function trimEdges(text: string) {
 const months = 'january february march april may june july august september october november december'.split(' ')
 
 // Treat a written weekday as a hint. Only the calendar date goes into the date input.
-function parseDate(text: string): string {
+export function parseDate(text: string): string {
   let iso = text.toLowerCase().replace(/^date\s*[:–—-]?\s*/, '')
     .replace(/^(mon|tue|wed|thu|fri|sat|sun)[a-z]*,?\s+/, '')
     .replace(/^([a-z]+) (\d{1,2}),? (\d{4})$/, '$2 $1 $3')
@@ -59,8 +59,6 @@ function readDetails(line: string, sheet: Sheet) {
   if (day) sheet.day = 'Day ' + day[1] + (day[2] ? ' of ' + day[2] : '')
   return true
 }
-
-const clock = /\b(?:\d{1,2}[:.]?\d{2}(?:\s*[ap]\.?m\.?)?|\d{1,2}\s*[ap]\.?m\.?)(?!\w)/i
 
 function readEvent(line: string, sheet: Sheet) {
   // Remove the scene number first so a three digit number cannot become a time.
